@@ -56,21 +56,81 @@ main {
     background-color:  #103060;
     padding-top: 50px;
     border-radius: 12px;
+    background-image: url("../assets/img/biblioteca.png");
 }
 
-button {
-    border-radius: 12px;
-    padding: 12px;
-    background-color: #7da7e5;
-    margin-top: 5px;
+a {
     text-decoration: none;
-    color:#fff
-}
-
-button:hover {
-    background-color: #6394de;
+    color:#fff;
+    border-radius: 5px;
+    padding: 3px;
+    background-color: #7da7e5;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    font-size: 15px;
 }
 
 .card-texto {
     color:#fff;
+    font-size: 25px;
+}
+
+#dicas {
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+.card-dicas {
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    background-color:  #a1cbddcf;
+    border-radius: 12px;
+    padding: 50px;
+    padding-top: 20px;
+}
+
+.card-dicas {
+    color:black;
+}
+
+.texto-dicas {
+    font-size: 15px;
+}
+
+#vestibular {
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+    flex-wrap: wrap;
+    padding-top: 20px;
+}
+
+.card-vestibular {
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    background-color:  #a1cbddcf;
+    border-radius: 12px;
+    padding: 50px;
+    padding-top: 20px;
+}
+
+.texto-vestibular {
+    font-size: 15px;
+}
+
+#vest {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+#texto1{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
 }
