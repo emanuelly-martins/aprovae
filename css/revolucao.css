@@ -89,11 +89,68 @@ header {
     background-color: #4039cb;
 }
 
+main {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    margin-top: 15px;
+}
+
+#intro p {
+    padding-left: 10px;
+}
+
+#cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: #c8deff;
+    width: 30%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+#baixar-arquivo {
+    margin-top: 20px;
+    background-color: #071f3a;
+    color:  white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#baixar-arquivo a {
+    padding-top: 90px;
+    background-color:#669ae8;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
 footer {
     background-color: #c8deff;
     color: #103060;
     padding: 10px;
-    margin-top: 40px;
+    margin-top: 20px;
     
 }
 
