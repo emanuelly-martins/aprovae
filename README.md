@@ -18,6 +18,29 @@
 ---
 <br>
 
+## Como executar
+1. Clone o repositório:
+   
+   ```bash
+   git clone https://github.com
+   ```
+3. Acesse a pasta do projeto:
+   
+   ```bash
+   cd nome-do-projeto
+   ```
+4. Acesse a pasta do projeto:
+   
+   ```bash
+   code .
+   ```
+5. Acesse a pasta do projeto:
+   ```bash
+   Clique na extensão (Go Live) e rode o site.
+   ```
+---
+<br>
+
 ## Desenvolvedores
 - Emanuelly Martins [GitHub] --> https://github.com/emanuelly-martins
 - Kevin Goulart [GitHub] --> https://github.com/kgtbra-dev
