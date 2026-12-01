@@ -85,17 +85,12 @@ span {
     gap: 15px;
 }
 
-#materias {
-    margin-bottom: 100px;
-    padding: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 50px;
-    justify-content: center;
+#intro-card {
+    margin-left: 50px;
 }
 
 #materias {
-    margin: 10px;
+    margin-bottom: 100px;
     padding: 10px;
     display: flex;
     flex-wrap: wrap;
