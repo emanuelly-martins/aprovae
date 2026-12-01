@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./assets/img/logo.png" alt="Logo de nosso site" width="450" height="120">
+  <h1>APROVAÊ</h1>
+  
 </div>
 <div>
   <p>
