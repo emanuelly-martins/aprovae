@@ -6,6 +6,7 @@
 
 body {
   background-color: #ffffff;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
 .cabecalho {
@@ -14,16 +15,19 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 40px; 
+  padding: 10px 40px;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 #logo {
-  height: 100px; 
+  height: 90px;
   width: auto;
 }
 
 #botoes-header {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
 }
 
@@ -32,31 +36,30 @@ body {
   color: white;
   padding: 10px 20px;
   border-radius: 8px;
-  transition: all 0.3s ease-in-out;
   text-decoration: none;
-  font-weight: 600px;
+  font-weight: 600;
+  display: inline-block;
 }
 
 .botao:hover {
-  background-color: #30B878;
+  background-color: #103060;
 }
 
 main {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 32px 20px ;
+  padding: 32px 20px;
 }
 
 .banner-simulados {
   background-color: #d6e4ff;
-  padding: 70px;
-  border-radius: 16px;      
-  margin-bottom: 48px;      
+  padding: 50px;
+  border-radius: 16px;
+  margin-bottom: 48px;
 }
 
 .banner-simulados h1 {
   color: #0b2545;
-  margin-top: 0;
   margin-bottom: 16px;
   line-height: 1.2;
 }
@@ -68,9 +71,24 @@ main {
   max-width: 800px;
   margin-bottom: 30px;
 }
+
+.banner-simulados a {
+  display: inline-block;
+  background-color: #103060;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+}
+
+.banner-simulados a:hover {
+  background-color: #103060;
+}
+
 .btn-azul {
-  display: flex;
-  background-color: #28b473;
+  display: inline-block;
+  background-color: #103060;
   color: #ffffff;
   font-weight: bold;
   text-decoration: none;
@@ -82,65 +100,58 @@ main {
   background-color: #103060;
 }
 
-.btn-destaque {
-  display: inline-block;
-  padding: 16px 32px;
-  background-color: #103060;
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: bold;
-  border-radius: 12px;
-}
-
-.btn-destaque:hover {
-  background-color: #103060;;
-}
-
-
 .grade-simulados {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 50px 32px;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
 }
 
-.cards {
-   display: flex;   
-   flex-wrap: wrap;
-    gap: 20px;
+.card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  box-shadow: rgba(16, 48, 96, 0.08);
 }
 
 .card img {
   width: 100%;
-  height: 240px;
+  height: 300px;
   object-fit: cover;
-  border-radius: 14px;
+  object-position: center;
   display: block;
-  background-color: #e2e8f0;
 }
 
 .card-info {
- margin-top: 20px;
-  width: 82%;
-  margin: 5px auto;
-  background-color: #f8fafc;
-  padding: 16px 20px;
-  border-radius: 12px;
+  padding: 20px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .card-info h3 {
-  font-size: 15px;
-  margin-bottom: 6px;
+  font-size: 17px;
+  margin-bottom: 14px;
   color: #103060;
 }
 
 .card-info a {
-  color: #103060;
+  display: inline-block;
+  background-color: #103060;
+  color: #ffffff;
   text-decoration: none;
-  font-weight: bold;
-  font-size: 15px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 22px;
+  border-radius: 8px;
 }
 
 .card-info a:hover {
-  text-decoration: underline;
+  background-color: #103060;
 }
