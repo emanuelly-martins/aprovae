@@ -71,48 +71,46 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+.introducao {
+  max-width: 1100px; /* acompanha a largura geral do conteúdo */
+  margin: 24px auto 32px auto; /* espaço em cima, centralizado nas laterais, e espaço antes dos cards */
+  padding: 0 20px; /* respiro nas laterais em telas menores */
+}
+
+.introducao h1 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #09244b; /* mesmo azul-marinho do tema */
+}
+
+.introducao p {
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
 #cards {
-    display: grid;
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: nowrap;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 16px;
     margin: 20px;
-}
 
+    
+}
 
 .card {
-    background-color: #071f3a;
-    color:  white;
-    width: 80%;
-    padding: 25px;
+    width: 31%;
+    padding: 20px;
     text-align: center;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-}
-
-
-.card .botao-materia {
-    margin-top: 20px;
-}
-
-
-.card h4 {
-    font-size: 18px;
-}
-
-
-.card a {
-    padding-top: 90px;
-    background-color:#669ae8;
-    padding: 10px 20px;
-    border-radius: 8px;
-    text-decoration: none;
+    background-color: #103060;
     color: white;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
+    border-radius: 12px;
+    min-height: 230px;
+    text-align: center;
+    
 }
 
 
@@ -124,7 +122,6 @@ footer {
     
 }
 
-
 #section-footer {
     display: flex;
     justify-content: space-between;
@@ -133,5 +130,9 @@ footer {
 }
 #section-footer h4 {
     margin-bottom: 10px;
+}
+
+.botao:hover {
+    background-color: #4039cb;
 }
 
