@@ -90,6 +90,11 @@ header {
 
 #introducao h2 {
     font-size: 50px;
+    color: white;
+}
+
+#introducao h2 i{
+    color: #96cce3;
 }
 
 #texto {
@@ -130,6 +135,30 @@ header {
 }
 
 .card a {
+    padding-top: 90px;
+    background-color:#669ae8;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#simulado {
+    margin: 20px;
+    background-color: #071f3a;
+    color:  white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+#simulado a {
     padding-top: 90px;
     background-color:#669ae8;
     padding: 10px 20px;
