@@ -89,6 +89,23 @@ header {
     background-color: #4039cb;
 }
 
+#cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+}
+
+.card {
+    background-color: #c8deff;
+    width: 30%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+}
+
 footer {
     background-color: #c8deff;
     color: #103060;
