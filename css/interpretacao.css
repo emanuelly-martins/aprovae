@@ -79,7 +79,6 @@ footer {
     
 }
 
-
 #section-footer {
     display: flex;
     justify-content: space-between;
@@ -88,4 +87,54 @@ footer {
 }
 #section-footer h4 {
     margin-bottom: 10px;
+}
+
+#texto h1 {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#texto p {
+    font-size: 20px;
+    padding: 20px;
+}
+
+#inicio {
+    font-size: 17px;
+    padding: 20px;
+}
+
+#pontos {
+    padding: 20px;
+}
+
+#galeria {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:10px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #c8deff;
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.texto-card {
+    font-size:30px;
+}
+
+#exemplo {
+    padding: 20px;
+}
+
+#texto-exemplo {
+    padding: 20px;
+    font-size: 17px;
 }
