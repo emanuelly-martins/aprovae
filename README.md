@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>APROVAÊ</h1>
-  
+  <img src="assets/img/readme-logo.png" alt="Aprovaê" width="100%" 
+  height="200">
 </div>
 <div>
   <p>
