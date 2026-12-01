@@ -5,7 +5,7 @@
 }
 
 main {
-    padding: 20px;
+    margin: 40px;
 }
 
 body {
@@ -73,7 +73,7 @@ header {
 
 #article-dentro-intro {
     background-color: #f0f3ff;
-    padding: 5px;
+    padding: 10px;
 }
 
 #p-maiusculo {
@@ -99,6 +99,16 @@ dt {
 .icones {
     width: 15px;
     margin-left: 5px;
+}
+
+#botaoEnviar {
+    margin-top: 5px;
+    text-decoration: none;
+    background-color:white;
+    padding: 2px;
+    border-radius: 3px;
+    color: black;
+    text-align: center;
 }
 
 form {
