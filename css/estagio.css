@@ -1,7 +1,7 @@
 * {
     box-sizing: border-box;
     margin: 0;
-    
+    padding: 0;
 }
 
 body {
@@ -94,17 +94,22 @@ span {
     justify-content: center;
 }
 
-#intro-card {
-    padding-left: 45px;
+#materias {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    border-radius: 5px;
 }
 
 .vagas {
+    padding: 20px;
     border-radius: 5px;
-    padding-left: 7px;
-    background-color: #c8deff;
+    background-color: #c8dfff77;
     align-items: center;
-    width: 45%;
-    padding: 10px;    
+    width: 45%;    
 }
 
 .vagas img {
