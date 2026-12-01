@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>APROVAÊ</h1>
+  <img src="./assets/img/logo.png" alt="Logo de nosso site" width="450" height="120">
 </div>
 <div>
   <p>
@@ -14,6 +14,29 @@
 - Disponibilizar simulados práticos.
 - Apresentar nossos cursos de destaque.
 
+---
+<br>
+
+## Como executar
+1. Clone o repositório:
+   
+   ```bash
+   git clone https://github.com
+   ```
+3. Acesse a pasta do projeto:
+   
+   ```bash
+   cd nome-do-projeto
+   ```
+4. Acesse a pasta do projeto:
+   
+   ```bash
+   code .
+   ```
+5. Acesse a pasta do projeto:
+   ```bash
+   Clique na extensão (Go Live) e rode o site.
+   ```
 ---
 <br>
 
