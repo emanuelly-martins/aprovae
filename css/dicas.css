@@ -134,3 +134,34 @@ a {
     text-align: center;
     margin-top: 20px;
 }
+
+#cont {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+
+#complementares  {
+     display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap:10px;
+    flex-wrap: wrap;
+}
+
+
+.card-comp {
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    background-color:  #a1cbddcf;
+    border-radius: 12px;
+    padding: 50px;
+    padding-top: 20px;
+}
+
+
+.texto-comp {
+    font-size: 15px;
+}
