@@ -18,16 +18,27 @@
 
 <br>
 
-## Tecnologias utilizadas no desenvolvimento da WEB
+## Tecnologias utilizadas no desenvolvimento da WEB :
 | Tecnologias | Onde foi usado |
 | --- | --- |
 | HTML | Estruturação |
 | CSS | Estilização |
-  
 
 <br>
 
-## Como executar
+## Estrutura do projeto :
+
+- `assets/` — diretório destinado aos recursos utilizados no portal.
+  - `files/` — arquivos complementares do projeto.
+  - `img/` — imagens e elementos visuais.
+- `css/` — contém os arquivos responsáveis pela estilização das páginas.
+- `pages/` — reúne as páginas secundárias do portal.
+- `index.html` — arquivo principal do projeto.
+- `README.md` — documentação com informações sobre o projeto.
+  
+<br>
+
+## Como executar :
 1. Clone o repositório:
    
    ```bash
@@ -50,7 +61,7 @@
 <br>
 
 ---
-## Desenvolvedore(a)s
+## Desenvolvedore(a)s :
 - Emanuelly Martins [GitHub] --> https://github.com/emanuelly-martins
 - Kevin Goulart [GitHub] --> https://github.com/kgtbra-dev
 - Thiago Santos [GitHub] --> https://github.com/Thi-ss
