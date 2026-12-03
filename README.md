@@ -4,8 +4,11 @@
 </div>
 <div>
   <p>
-    Uma plataforma completa criada para apoiar a jornada
-    educacional dos alunos.
+    O Aprovaê é um portal educativo, com o objetivo de expandir os horizontes do conhecimento, conciliando ele com o mundo digital, tornando seus estudos mais dinâmicos e eficientes!
+  </p>
+  <p>
+    Projeto este que foi composto por, páginas de simulados, notícias, informações sobre as matérias selecionadas, apresentação de nossos cursos em destaque e uma página apresentando a equipe de alunos que fez parte desse projeto final.
+    Além de possuir uma área para os usuários entrarem em contato com nossa equipe e deixarem uma avaliação de sua experiencia com nosso trabalho.
   </p>
 </div>
 <br>
@@ -14,6 +17,7 @@
 - Reunir informações de nossas disciplinas.
 - Disponibilizar simulados práticos.
 - Apresentar nossos cursos de destaque.
+- 
 
 ---
 <br>
