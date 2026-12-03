@@ -13,13 +13,18 @@
 </div>
 <br>
 
-## Funcionalidades
-- Reunir informações de nossas disciplinas.
-- Disponibilizar simulados práticos.
-- Apresentar nossos cursos de destaque.
-- 
 
----
+
+
+<br>
+
+## Tecnologias utilizadas no desenvolvimento da WEB
+| Tecnologias | Onde foi usado |
+| --- | --- |
+| HTML | Estruturação |
+| CSS | Estilização |
+  
+
 <br>
 
 ## Como executar
@@ -42,10 +47,10 @@
    ```bash
    Clique na extensão (Go Live) e rode o site.
    ```
----
 <br>
 
-## Desenvolvedores
+---
+## Desenvolvedore(a)s
 - Emanuelly Martins [GitHub] --> https://github.com/emanuelly-martins
 - Kevin Goulart [GitHub] --> https://github.com/kgtbra-dev
 - Thiago Santos [GitHub] --> https://github.com/Thi-ss
