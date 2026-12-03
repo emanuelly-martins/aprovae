@@ -62,14 +62,16 @@
 
 ---
 ## Desenvolvedore(a)s :
-- Emanuelly Martins [GitHub] --> https://github.com/emanuelly-martins
-- Kevin Goulart [GitHub] --> https://github.com/kgtbra-dev
-- Thiago Santos [GitHub] --> https://github.com/Thi-ss
-- Letícia Santos [GitHub] --> https://github.com/Let64
-- Gabriela Gimenes [GitHub] --> https://github.com/gabygimenes
-- Pamela Carvalho [GitHub] --> https://github.com/Pamcarvalho0
-- Paloma Fernanda [GitHub] --> https://github.com/palomafsil
-- Maria Eduarda [GitHub] --> https://github.com/mariaecandido6-lgtm
+| Aluno(a)s | Perfil [GitHub] |
+| --- | --- |
+| Emanuelly Martins | https://github.com/emanuelly-martins |
+| Kevin Goulart | https://github.com/kgtbra-dev |
+| Thiago Santos | https://github.com/Thi-ss |
+| Letícia Santos | https://github.com/Let64 |
+| Gabriela Gimenes | https://github.com/gabygimenes |
+| Pamela Carvalho | https://github.com/Pamcarvalho0 |
+| Paloma Fernanda | https://github.com/palomafsil |
+| Maria Eduarda | https://github.com/mariaecandido6-lgtm |
 
 ---
 <br>
