@@ -71,6 +71,11 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
 .introducao {
   max-width: 1100px; /* acompanha a largura geral do conteúdo */
   margin: 24px auto 32px auto; /* espaço em cima, centralizado nas laterais, e espaço antes dos cards */
