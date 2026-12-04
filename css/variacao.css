@@ -71,8 +71,44 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+main {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+#intro p {
+    margin-top: 15px;
+    padding-left: 10px;
+}
+
+#cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.card {
+    background-color: #c8deff;
+    width: 40%;
+    padding: 20px;
+    border-radius: 20px;
+}
+
 #baixar-arquivo {
-    margin: 20px;
     margin-top: 20px;
     background-color: #071f3a;
     color:  white;
