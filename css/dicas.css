@@ -201,7 +201,6 @@ a {
     padding-top: 20px;
 }
 
-
 .texto-comp {
     font-size: 15px;
 }
@@ -211,10 +210,7 @@ footer {
     color: #103060;
     padding: 10px;
     margin-top: 40px;
-
-
 }
-
 
 #section-footer {
     display: flex;
@@ -222,6 +218,7 @@ footer {
     padding: 10px 5px;
     align-items: center;
 }
+
 #section-footer h4 {
     margin-bottom: 10px;
 }
