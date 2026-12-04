@@ -71,6 +71,20 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+.botao {
+    background-color: #103060;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #4039cb;
+}
+
 main {
     padding: 20px;
 }
@@ -135,7 +149,7 @@ footer {
     background-color: #c8deff;
     color: #103060;
     padding: 10px;
-    margin-top: 40px;
+    margin-top: 20px;
     
 }
 
