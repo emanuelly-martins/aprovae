@@ -118,6 +118,19 @@ h1 {
     
 }
 
+.botao {
+    background-color: #103060;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #4039cb;
+}
 
 footer {
     background-color: #c8deff;
@@ -136,8 +149,3 @@ footer {
 #section-footer h4 {
     margin-bottom: 10px;
 }
-
-.botao:hover {
-    background-color: #4039cb;
-}
-
