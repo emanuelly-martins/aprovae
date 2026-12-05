@@ -146,6 +146,25 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+iframe {
+    width: 100%;
+
+}
+
+#videos {
+    padding: 20px;
+}
+
+#cards-videos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+    margin: 20px;
+}
+
 #simulado {
     margin: 20px;
     background-color: #071f3a;
