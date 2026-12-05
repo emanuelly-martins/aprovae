@@ -144,3 +144,26 @@ header {
 .card-texto {
     padding: 10px;
 }
+
+#galeria-imgs-historia {
+    display: flex;
+    justify-content: space-between;
+    gap:12px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card2 {
+    background-color: #b5d3e2;
+    padding: 20px;
+    border-radius: 12px;
+    width: 700px;
+}
+.card2 img {
+     width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-left: 20px;
+}
+   
