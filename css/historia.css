@@ -152,7 +152,11 @@ iframe {
 }
 
 #videos {
+    margin: 20px;
     padding: 20px;
+    background-color: #071f3a;
+    color: white;
+    border-radius: 8px;
 }
 
 #cards-videos {
@@ -166,7 +170,7 @@ iframe {
 }
 
 .card-video {
-    background-color: #071f3a;
+    background-color: #0b2542;
     color:  white;
     width: 30%;
     padding: 20px;
