@@ -169,6 +169,29 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+iframe {
+    width: 100%;
+
+}
+
+#videos {
+    margin: 20px;
+    padding: 20px;
+    background-color: #071f3a;
+    color: white;
+    border-radius: 8px;
+}
+
+#cards-videos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+    margin: 20px;
+}
+
 .botao {
     background-color: #103060;
     color: white;
