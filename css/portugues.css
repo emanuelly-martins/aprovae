@@ -210,6 +210,11 @@ iframe {
     transition: all 0.3s ease-in-out;
 }
 
+.card-video .botao-video {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
 .botao {
     background-color: #103060;
     color: white;
