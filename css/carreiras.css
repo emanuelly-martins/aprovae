@@ -4,6 +4,10 @@
     padding: 0;
 }
 
+body {
+    background-color: #F7F9FC;
+}
+
 header {
     background-color: #c8deff;;
     color: #103060;
@@ -19,7 +23,7 @@ header {
 }
 
 #logo-img {
-    padding-right: 100px;
+     padding-right: 80px;;
 }
 
 #menu {
@@ -69,4 +73,74 @@ header {
 
 #contato a:hover {
     background-color: #4039cb;
+}
+
+#texto {
+    background-color: #EAF1F8;
+    padding: 20px;
+    text-align: center;
+}
+
+#texto h1 {
+    font-size: 40px;
+    color:#0B2344;
+}
+
+#texto p {
+    color:#0B2344;
+}
+
+#area {
+    padding: 20px;
+    text-align: center;
+}
+
+#galeria {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.card {
+    background-color: #d5e5eb;
+    padding: 20px;
+    width: 300px;
+    height: 100px;
+    padding-bottom: 100px;
+    border-radius: 12px;
+}
+
+#img-galeria img {
+    width: 50px;
+}
+
+#galeria-imgs-portugues {
+    display: flex;
+    justify-content: space-between;
+    gap:12px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.card1 {
+    background-color: #b5d3e2;
+    padding: 20px;
+    border-radius: 12px;
+    width: 700px;
+}
+
+.card1 img {
+    width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-left: 20px;
+}
+
+#carreiras {
+    padding: 20px;
+}
+
+.card-texto {
+    padding: 10px;
 }
