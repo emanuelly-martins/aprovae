@@ -165,6 +165,14 @@ iframe {
     margin: 20px;
 }
 
+.card-video {
+    background-color: #071f3a;
+    color:  white;
+    width: 30%;
+    padding: 20px;
+    border-radius: 8px;
+}
+
 #simulado {
     margin: 20px;
     background-color: #071f3a;
