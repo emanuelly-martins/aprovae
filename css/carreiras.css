@@ -123,7 +123,7 @@ header {
 }
 
 .card1 {
-    background-color: #b5d3e2;
+    background-color: #c8deff;
     padding: 20px;
     border-radius: 12px;
     width: 700px;
@@ -154,11 +154,12 @@ header {
 }
 
 .card2 {
-    background-color: #b5d3e2;
+    background-color: #c8deff;
     padding: 20px;
     border-radius: 12px;
     width: 700px;
 }
+
 .card2 img {
      width: 600px;
     height: 350px;
