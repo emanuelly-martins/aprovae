@@ -67,9 +67,10 @@ body {
     margin-top: 10px;
 }
 
+
 #galeria-imgs {
     display: flex;
-    gap:10px;
+    gap: 100px;
     flex-wrap: wrap;
     justify-content: space-between;
     background-color: #c8deff;
@@ -84,24 +85,23 @@ body {
     border-radius: 30px;
     object-fit: cover;
     animation-name: moverParaDireitaSuave;
-    animation-duration: 15s;
+    animation-duration: 10s;
 }
 
 .card-texto {
     text-align: center;
     margin-bottom: 20px;
     animation-name: moverParaDireitaSuave;
-    animation-duration: 15s;
+    animation-duration: 10s;
 }
 
 #anima {
     animation-name: moverParaDireitaSuave;
-    animation-duration: 15s;
+    animation-duration: 10s;
     animation-direction: alternate;
 }
 
-
-@keyframes moverParaDireitaSuave{
+@keyframes moverParaDireitaSuave {
     0% {transform: translateX(800%);}
     110% {transform: translateX(-110%);}
 }
@@ -136,4 +136,9 @@ footer {
     cursor: pointer;
     transition: all 0.3s ease-in-out;
     text-decoration: none;
+}
+
+#integrantes h2 {
+    text-align: center;
+    font-size: 30px;
 }
