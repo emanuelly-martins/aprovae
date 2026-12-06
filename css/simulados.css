@@ -4,26 +4,73 @@
   padding: 0;
 }
 
-body {
-  background-color: #ffffff;
-  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+header {
+    background-color: #c8deff;;
+    color: #103060;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.cabecalho {
-  background-color: #c8deff;
-  color: #103060;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 40px;
-  flex-wrap: wrap;
-  gap: 16px;
+#logo-img img {
+    width: 100%;
+    height: 120px;
 }
 
-#logo {
-  height: 90px;
-  width: auto;
+#logo-img {
+    padding-right: 80px;
 }
+
+#menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 33%;
+}
+
+#menu a {
+    background-color: #103060;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#menu a:hover {
+    background-color: #4039cb;
+}
+
+#menu #botao-especial {
+    background-color:#4039cb;
+}
+
+#contato {
+    width: 33%;
+    text-align: right;
+    padding-right: 50px;
+    margin-left: 85px;
+}
+
+#contato a {
+    background-color:#103060;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#contato a:hover {
+    background-color: #4039cb;
+}
+
 
 #botoes-header {
   display: flex;
