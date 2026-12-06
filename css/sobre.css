@@ -103,7 +103,7 @@ body {
     gap:10px;
     flex-wrap: wrap;
     justify-content: space-between;
-    background-color: rgb(127, 246, 255);
+    background-color: #c8deff;
     margin-top: 20px;
     overflow-x: hidden;
 }
