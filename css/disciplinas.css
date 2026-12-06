@@ -159,6 +159,7 @@ span {
 }
 
 .conteiner {
+    text-align: center;
     border-radius: 3px;
     background-color: #071f3a;
     padding: 30px;
@@ -169,9 +170,10 @@ span {
 .conteiner:hover {
     transform: translateY(-5px);
 }
+
 a {
-    border-radius: 4px;
     padding: 5px 99px;
+    border-radius: 4px;
     background-color: #9ee0fc;
     text-decoration: none;
     color: #F7F9FC;
@@ -188,6 +190,11 @@ a:hover {
   gap: 50px;
   margin-left: 30px;
   margin-right: 30px;
+}
+
+.link {
+    align-items: center;
+    width: 100%;
 }
 
 footer {
