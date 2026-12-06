@@ -71,14 +71,14 @@ header {
     background-color: #4039cb;
 }
 
-
 main {
     padding: 10px;
 }
-#dic {
+
+#dic h1 {
     text-align: center;
     margin-top: 20px;
-    font-size: 15px;
+    font-size: 40px;
 }
 
 #galeria-cards {
@@ -104,7 +104,7 @@ a {
     color:#fff;
     border-radius: 5px;
     padding: 3px;
-    background-color: #7da7e5;
+    background-color: #669ae8;
     padding-bottom: 5px;
     margin-top: 20px;
     font-size: 15px;
