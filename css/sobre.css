@@ -79,8 +79,10 @@ body {
 
 .card img {
     width: 240px;
+    height: 300px;
     padding: 20px;
     border-radius: 30px;
+    object-fit: cover;
     animation-name: moverParaDireitaSuave;
     animation-duration: 15s;
 }
