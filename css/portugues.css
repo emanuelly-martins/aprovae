@@ -23,7 +23,7 @@ header {
 }
 
 #logo-img {
-    padding-right: 100px;
+    padding-right: 80px;
 }
 
 #menu {
@@ -71,6 +71,10 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+#contato a:hover {
+    background-color: #4039cb;
+}
+
 #introducao {
     background-color: #071f3a;
     color: #96cce3;
@@ -85,6 +89,11 @@ header {
 
 #introducao h2 {
     font-size: 50px;
+    color: white;
+}
+
+#introducao h2 i{
+    color: #96cce3;
 }
 
 
@@ -117,6 +126,7 @@ header {
 
 .card .botao-materia {
     margin-top: 20px;
+    margin-bottom: 10px;
 }
 
 
@@ -134,6 +144,75 @@ header {
     color: white;
     cursor: pointer;
     transition: all 0.3s ease-in-out;
+}
+
+#simulado {
+    margin: 20px;
+    background-color: #071f3a;
+    color:  white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#simulado a {
+    padding-top: 90px;
+    background-color:#669ae8;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+iframe {
+    width: 100%;
+
+}
+
+#videos {
+    margin: 20px;
+    padding: 20px;
+    background-color: #071f3a;
+    color: white;
+    border-radius: 8px;
+}
+
+#cards-videos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 16px;
+    margin: 20px;
+}
+
+.card-video {
+    background-color: #0b2542;
+    color:  white;
+    width: 30%;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.card-video a {
+    background-color:#669ae8;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.card-video .botao-video {
+    margin-top: 20px;
+    margin-bottom: 10px;
 }
 
 .botao {

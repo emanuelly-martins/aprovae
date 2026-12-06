@@ -23,7 +23,7 @@ header {
 }
 
 #logo-img {
-    padding-right: 100px;
+    padding-right: 80px;
 }
 
 #menu {
@@ -79,6 +79,111 @@ footer {
     
 }
 
+#section-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px;
+    align-items: center;
+}
+#section-footer h4 {
+    margin-bottom: 10px;
+}
+
+#texto h1 {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#texto p {
+    font-size: 20px;
+    padding: 20px;
+}
+
+#inicio {
+    font-size: 17px;
+    padding: 20px;
+}
+
+#pontos {
+    padding: 20px;
+}
+
+#galeria {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap:10px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #c8deff;
+    width: 400px;
+    height: 50px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.texto-card {
+    font-size:30px;
+}
+
+#exemplo {
+    padding: 20px;
+}
+
+#texto-exemplo {
+    padding: 20px;
+    font-size: 17px;
+}
+
+#baixar-arquivo {
+    margin: 20px;
+    margin-top: 20px;
+    background-color: #071f3a;
+    color:  white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#baixar-arquivo a {
+    padding-top: 90px;
+    background-color:#669ae8;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.botao {
+    background-color: #103060;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #4039cb;
+}
+
+footer {
+    background-color: #c8deff;
+    color: #103060;
+    padding: 10px;
+    margin-top: 40px;
+    
+}
 
 #section-footer {
     display: flex;

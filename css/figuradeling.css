@@ -23,7 +23,7 @@ header {
 }
 
 #logo-img {
-    padding-right: 100px;
+    padding-right: 80px;
 }
 
 #menu {
@@ -71,40 +71,67 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+h1 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.introducao {
+  max-width: 1100px; /* acompanha a largura geral do conteúdo */
+  margin: 24px auto 32px auto; /* espaço em cima, centralizado nas laterais, e espaço antes dos cards */
+  padding: 0 20px; /* respiro nas laterais em telas menores */
+}
+
+.introducao h1 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #09244b; /* mesmo azul-marinho do tema */
+}
+
+.introducao p {
+  margin-top: 0;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
 #cards {
-    display: grid;
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: nowrap;
-    gap: 10px;
+    flex-wrap: wrap;
+    gap: 16px;
     margin: 20px;
+
+    
 }
 
-
 .card {
+    width: 31%;
+    padding: 20px;
+    text-align: center;
+    background-color: #103060;
+    color: white;
+    border-radius: 12px;
+    min-height: 230px;
+    text-align: center;
+    
+}
+
+#baixar-arquivo {
+    margin: 20px;
+    margin-top: 20px;
     background-color: #071f3a;
     color:  white;
-    width: 80%;
-    padding: 25px;
+    padding: 20px;
     text-align: center;
     border-radius: 8px;
     display: flex;
-    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
 }
 
-
-.card .botao-materia {
-    margin-top: 20px;
-}
-
-
-.card h4 {
-    font-size: 18px;
-}
-
-
-.card a {
+#baixar-arquivo a {
     padding-top: 90px;
     background-color:#669ae8;
     padding: 10px 20px;
@@ -115,6 +142,19 @@ header {
     transition: all 0.3s ease-in-out;
 }
 
+.botao {
+    background-color: #103060;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #4039cb;
+}
 
 footer {
     background-color: #c8deff;
@@ -123,7 +163,6 @@ footer {
     margin-top: 40px;
     
 }
-
 
 #section-footer {
     display: flex;
@@ -134,4 +173,3 @@ footer {
 #section-footer h4 {
     margin-bottom: 10px;
 }
-

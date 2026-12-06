@@ -5,40 +5,80 @@
 }
 
 header {
-    background-color: #c8deff;
+    background-color: #c8deff;;
     color: #103060;
     display: flex;
-    align-items: center;
+    flex-direction: row;
     justify-content: space-between;
-    padding: 20px 10px;
+    align-items: center;
 }
 
-#logo-header img {
-    width: 200px;
+#logo-img img {
+    width: 100%;
+    height: 120px;
+}
+
+#logo-img {
+    padding-right: 100px;
+}
+
+#menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 33%;
+}
+
+#menu a {
+    background-color: #103060;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#menu a:hover {
+    background-color: #4039cb;
+}
+
+#menu #botao-especial {
+    background-color:#4039cb;
+}
+
+#contato {
+    width: 33%;
+    text-align: right;
+    padding-right: 50px;
+    margin-left: 85px;
+}
+
+#contato a {
+    background-color:#103060;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+#contato a:hover {
+    background-color: #4039cb;
 }
 
 main {
     padding: 10px;
 }
 
-.botao {
-    background-color: #103060;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
-    text-decoration: none;
-}
-
-.botao:hover {
-    background-color: #4039cb;
-}
-
-#dic {
+#dic h1 {
     text-align: center;
     margin-top: 20px;
-    font-size: 15px;
+    font-size: 40px;
 }
 
 #galeria-cards {
@@ -64,7 +104,7 @@ a {
     color:#fff;
     border-radius: 5px;
     padding: 3px;
-    background-color: #7da7e5;
+    background-color: #669ae8;
     padding-bottom: 5px;
     margin-top: 20px;
     font-size: 15px;
@@ -87,7 +127,7 @@ a {
     height: 200px;
     width: 400px;
     text-align: center;
-    background-color:  #a1cbddcf;
+    background-color:  #c8deff;
     border-radius: 12px;
     padding: 50px;
     padding-top: 20px;
@@ -113,7 +153,7 @@ a {
     height: 200px;
     width: 400px;
     text-align: center;
-    background-color:  #a1cbddcf;
+    background-color:  #c8deff;
     border-radius: 12px;
     padding: 50px;
     padding-top: 20px;
@@ -133,4 +173,66 @@ a {
     font-size: 30px;
     text-align: center;
     margin-top: 20px;
+}
+
+#cont {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+
+#complementares  {
+     display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap:10px;
+    flex-wrap: wrap;
+}
+
+
+.card-comp {
+    height: 200px;
+    width: 400px;
+    text-align: center;
+    background-color:  #c8deff;
+    border-radius: 12px;
+    padding: 50px;
+    padding-top: 20px;
+}
+
+.texto-comp {
+    font-size: 15px;
+}
+
+footer {
+    background-color: #c8deff;
+    color: #103060;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+#section-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 5px;
+    align-items: center;
+}
+
+#section-footer h4 {
+    margin-bottom: 10px;
+}
+
+.botao:hover {
+    background-color: #4039cb;
+}
+
+.botao {
+    background-color: #103060;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
 }
