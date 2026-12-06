@@ -214,3 +214,21 @@ footer {
 #section-footer h4 {
     margin-bottom: 10px;
 }
+
+.consulta-texto {
+    background-color: #d7e2e1;
+    margin: 24px;
+    max-width: 1200px;
+    border-radius: 15px;
+    padding: 20px;
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333;
+    text-align: center;
+    position: relative;
+    width: 92%;
+    max-width: 1200px;
+    margin: 20px auto;
+    overflow: hidden;
+
+}
