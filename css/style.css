@@ -50,7 +50,7 @@ h2 {
 }
 
 #section-apresentacao {
-    background-image: linear-gradient(to top, #3853ac, #dbe9f7);
+    background: linear-gradient(to top, #3853ac, #dbe9f7);
     padding: 20px 10px;
     border-radius: 5px;
 }
