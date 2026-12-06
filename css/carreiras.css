@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #F7F9FC;
+    background-color: white;
 }
 
 header {
@@ -93,6 +93,7 @@ header {
 #area {
     padding: 20px;
     text-align: center;
+    font-size: 20px;
 }
 
 #galeria {
@@ -102,7 +103,7 @@ header {
 }
 
 .card {
-    background-color: #d5e5eb;
+    background-color: #d1e7ef;
     padding: 20px;
     width: 300px;
     height: 100px;
@@ -137,8 +138,10 @@ header {
     margin-left: 20px;
 }
 
-#carreiras {
+#carreiras h2 {
     padding: 20px;
+    font-size: 40px;
+    text-align: center;
 }
 
 .card-texto {
@@ -198,4 +201,16 @@ footer {
     cursor: pointer;
     transition: all 0.3s ease-in-out;
     text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    background-color: #c8deff;
+    color:#0B2344;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.card2-texto {
+    padding: 10px;
 }
