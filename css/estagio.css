@@ -110,6 +110,7 @@ span {
 }
 
 .vagas img {
+    margin-right: 10px;
     height: 80px;
     width: 80px;
 }
