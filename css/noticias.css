@@ -11,77 +11,40 @@ body {
 
 
 header {
-    background-color: #c8deff;;
+    background-color: #c8deff;
     color: #103060;
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
-main{
-    border-radius: 30%;
-}
-
-#logo-img img {
+#logo {
     width: 100%;
     height: 120px;
 }
 
-
-#logo-img {
-    padding-right: 100px;
-}
-
-
-#menu {
+#botoes-header {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: nowrap;
     gap: 10px;
-    width: 33%;
 }
 
+#botao-contato {
+    font-weight: bold;
+    margin-right: 40px;
+} 
 
-#menu a {
+.botao {
     background-color: #103060;
+    color: white;
     padding: 10px 20px;
     border-radius: 8px;
-    text-decoration: none;
-    color: white;
     cursor: pointer;
     transition: all 0.3s ease-in-out;
+    text-decoration: none;
 }
 
-
-#menu a:hover {
+.botao:hover {
     background-color: #4039cb;
-}
-
-
-#menu #botao-especial {
-    background-color:#4039cb;
-}
-
-
-#contato {
-    width: 33%;
-    text-align: right;
-    padding-right: 50px;
-    margin-left: 85px;
-}
-
-
-#contato a {
-    background-color:#103060;
-    padding: 10px;
-    border-radius: 8px;
-    text-decoration: none;
-    color: white;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
 }
 
 .banner {
@@ -187,32 +150,17 @@ h3 {
 footer {
     background-color: #c8deff;
     color: #103060;
-    padding:20px;
+    padding: 10px;
     margin-top: 40px;
-}
-
-
-
-.botao {
-    background-color: #103060;
-    color: white;
-    padding: 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
-    text-decoration: none;
-}
-.botao:hover {
-    background-color: #4039cb;
+    
 }
 
 #section-footer {
     display: flex;
     justify-content: space-between;
-    padding: 5px 0px;
+    padding: 10px 5px;
+    align-items: center;
 }
-
-
 #section-footer h4 {
     margin-bottom: 10px;
 }
