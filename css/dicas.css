@@ -69,7 +69,7 @@ main {
     background-image: url("../assets/img/biblioteca.png");
 }
 
-a {
+.card a {
     text-decoration: none;
     color:#fff;
     border-radius: 5px;
@@ -180,6 +180,7 @@ footer {
     color: #103060;
     padding: 10px;
     margin-top: 40px;
+    
 }
 
 #section-footer {
@@ -188,21 +189,6 @@ footer {
     padding: 10px 5px;
     align-items: center;
 }
-
 #section-footer h4 {
     margin-bottom: 10px;
-}
-
-.botao:hover {
-    background-color: #4039cb;
-}
-
-.botao {
-    background-color: #103060;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
-    text-decoration: none;
 }
