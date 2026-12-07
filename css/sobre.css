@@ -6,69 +6,38 @@
 }
 
 header {
-    background-color: #c8deff;;
+    background-color: #c8deff;
     color: #103060;
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
-#logo-img img {
+#logo {
     width: 100%;
     height: 120px;
 }
 
-#logo-img {
-    padding-right: 100px;
-}
-
-#menu {
+#botoes-header {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: nowrap;
     gap: 10px;
-    width: 33%;
 }
 
-#menu a {
+#botao-contato {
+    margin-right: 40px;
+} 
+
+.botao {
     background-color: #103060;
+    color: white;
     padding: 10px 20px;
     border-radius: 8px;
-    text-decoration: none;
-    color: white;
     cursor: pointer;
     transition: all 0.3s ease-in-out;
-}
-
-#menu a:hover {
-    background-color: #4039cb;
-}
-
-#menu #botao-especial {
-    background-color:#4039cb;
-}
-
-#contato {
-    width: 33%;
-    text-align: right;
-    padding-right: 50px;
-    margin-left: 85px;
-}
-
-#contato a {
-    background-color:#103060;
-    padding: 10px 20px;
-    border-radius: 8px;
     text-decoration: none;
-    color: white;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
 }
 
-#contato a:hover {
+.botao:hover {
     background-color: #4039cb;
 }
 
@@ -76,11 +45,14 @@ main {
     padding: 10px;
 }
 
+body {
+    background-color: white;
+}
+
 #hero {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: aqua;
     padding: 20px;
     margin-top: 20px;
 }
@@ -95,39 +67,41 @@ main {
     margin-top: 10px;
 }
 
+
 #galeria-imgs {
     display: flex;
-    gap:10px;
+    gap: 100px;
     flex-wrap: wrap;
     justify-content: space-between;
-    background-color: rgb(127, 246, 255);
+    background-color: #c8deff;
     margin-top: 20px;
     overflow-x: hidden;
 }
 
 .card img {
     width: 240px;
+    height: 300px;
     padding: 20px;
     border-radius: 30px;
+    object-fit: cover;
     animation-name: moverParaDireitaSuave;
-    animation-duration: 15s;
+    animation-duration: 10s;
 }
 
 .card-texto {
     text-align: center;
     margin-bottom: 20px;
     animation-name: moverParaDireitaSuave;
-    animation-duration: 15s;
+    animation-duration: 10s;
 }
 
 #anima {
     animation-name: moverParaDireitaSuave;
-    animation-duration: 15s;
+    animation-duration: 10s;
     animation-direction: alternate;
 }
 
-
-@keyframes moverParaDireitaSuave{
+@keyframes moverParaDireitaSuave {
     0% {transform: translateX(800%);}
     110% {transform: translateX(-110%);}
 }
@@ -162,4 +136,9 @@ footer {
     cursor: pointer;
     transition: all 0.3s ease-in-out;
     text-decoration: none;
+}
+
+#integrantes h2 {
+    text-align: center;
+    font-size: 30px;
 }

@@ -7,30 +7,31 @@
     </head>
     <body>
         <header id="topo">
-            <section id="logo">
-                <section id="logo-img" >
-                    <img src="../assets/img/logo.png" alt="imagem da logo do site escrito Aprovaê" />
-                </section>
-            </section>
-
-            <section id="menu">
-                <p><b><a href="../index.html">Início</a></b></p>
-                <p><b><a href="carreiras.html">Carreiras</a></b></p>
-                <p><b><a href="dicas.html">Dicas</a></b></p>
-                <p><b><a href="sobre.html">Sobre</a></b></p>
-                <p><b><a href="estagio.html">Estágio</a></b></p>
-                <p><b><a href="noticias.html">Notícias</a></b></p>
-                <p><b><a href="disciplinas.html">Disciplinas</a></b></p>
-            </section>
-
-            <section id="contato">
-                <p><b><a href="contato.html">Contato</a></b></p>
-            </section>
+            <section>
+            <img
+          id="logo"
+          src="../assets/img/logo.png"
+          alt="logo do site aprovaê"
+            />
+        </section>
+      <section id="botoes-header">
+                <p><b><a class="botao" href="../index.html">Início</a></b></p>
+                <p><b><a class="botao" href="carreiras.html">Carreiras</a></b></p>
+                <p><b><a class="botao" href="dicas.html">Dicas</a></b></p>
+                <p><b><a class="botao" href="sobre.html">Sobre</a></b></p>
+                <p><b><a class="botao" href="estagio.html">Estágio</a></b></p>
+                <p><b><a class="botao" href="noticias.html">Notícias</a></b></p>
+                <p><b><a class="botao" href="disciplinas.html">Disciplinas</a></b></p>
+      </section>
+      <section>
+            <p><b><a id="botao-contato" href="contato.html" class="botao"
+            >Entrar em contato</a></b></p>
+      </section>
         </header>
 
         <main>
             <section id="texto">
-                <h1>Descubra a sua carreira</h1>
+                <h1><i>Descubra a sua carreira</i></h1>
                 <p>Descubra novas possibilidades e encontre caminhos para o seu futuro.</p>
             </section>
 
@@ -55,7 +56,7 @@
                     </section>
 
                     <section class="texto-card">
-                        <p>História</p>
+                        <p><a href="#galeria-imgs-historia">História</a></p>
                     </section>
                 </section>
             </section>
@@ -110,8 +111,71 @@
                     </section>
                 </section>
             </section>
+
+            <section id="galeria-imgs-historia">
+                <section class="card2">
+                    <section>
+                        <img src="../assets/img/historiadora.jpg">
+                    </section>
+
+                    <section class="card2-texto">
+                        <h3>Historiadora</h3>
+                        <p>Pesquisa, analisa e interpreta acontecimentos do passado para compreender a formação das sociedades.</p>
+                    </section>
+                </section>
+
+                <section class="card2">
+                    <section>
+                        <img src="../assets/img/professora.jpg">
+                    </section>
+
+                    <section class="card2-texto">
+                        <h3>Professora</h3>
+                        <p>Ensina acontecimentos históricos, culturas e transformações sociais, ajudando os alunos a compreender o mundo.</p>
+                    </section>
+                </section>
+
+                <section class="card2">
+                    <section>
+                        <img src="../assets/img/arqueologo.jpg">
+                    </section>
+
+                    <section class="card2-texto">
+                        <h3>Arqueólogo</h3>
+                        <p>Estuda sociedades antigas por meio de objetos, construções, fósseis e outros vestígios.</p>
+                    </section>
+                </section>
+
+                <section class="card2">
+                    <section>
+                        <img src="../assets/img/museologo.jpg">
+                    </section>
+
+                    <section class="card2-texto">
+                        <h3>Museólogo</h3>
+                        <p>Trabalha na preservação, organização e exposição de objetos históricos e culturais em museus.</p>
+                    </section>
+                </section>
+            </section>
         </main>
 
-        <footer></footer>
+        <footer>
+             <section id="section-footer">
+            <article>
+                <h4>Aprovaê</h4>
+                <p>Projeto desenvolvido para fins educacionais.</p>
+            </article>
+
+            <article>
+                <h4>Créditos</h4>
+                <p>Thiago • Emanuelly • Pamela • Kevin • Letícia • Maria • Gabriela • Paloma</p>
+
+            </article>
+
+            <article>
+                <a href="#topo" class="botao">Voltar ao topo</a>
+            </article>
+        </section>
+        </footer>
     </body>
 </html>

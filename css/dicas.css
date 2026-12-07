@@ -5,80 +5,50 @@
 }
 
 header {
-    background-color: #c8deff;;
+    background-color: #c8deff;
     color: #103060;
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
-#logo-img img {
+#logo {
     width: 100%;
     height: 120px;
 }
 
-#logo-img {
-    padding-right: 100px;
-}
-
-#menu {
+#botoes-header {
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: nowrap;
     gap: 10px;
-    width: 33%;
 }
 
-#menu a {
+#botao-contato {
+    font-weight: bold;
+    margin-right: 40px;
+} 
+
+.botao {
     background-color: #103060;
+    color: white;
     padding: 10px 20px;
     border-radius: 8px;
-    text-decoration: none;
-    color: white;
     cursor: pointer;
     transition: all 0.3s ease-in-out;
-}
-
-#menu a:hover {
-    background-color: #4039cb;
-}
-
-#menu #botao-especial {
-    background-color:#4039cb;
-}
-
-#contato {
-    width: 33%;
-    text-align: right;
-    padding-right: 50px;
-    margin-left: 85px;
-}
-
-#contato a {
-    background-color:#103060;
-    padding: 10px 20px;
-    border-radius: 8px;
     text-decoration: none;
-    color: white;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
 }
 
-#contato a:hover {
+.botao:hover {
     background-color: #4039cb;
 }
-
 
 main {
     padding: 10px;
 }
-#dic {
+
+#dic h1 {
     text-align: center;
     margin-top: 20px;
-    font-size: 15px;
+    font-size: 40px;
 }
 
 #galeria-cards {
@@ -99,12 +69,12 @@ main {
     background-image: url("../assets/img/biblioteca.png");
 }
 
-a {
+.card a {
     text-decoration: none;
     color:#fff;
     border-radius: 5px;
     padding: 3px;
-    background-color: #7da7e5;
+    background-color: #669ae8;
     padding-bottom: 5px;
     margin-top: 20px;
     font-size: 15px;
@@ -127,7 +97,7 @@ a {
     height: 200px;
     width: 400px;
     text-align: center;
-    background-color:  #a1cbddcf;
+    background-color:  #c8deff;
     border-radius: 12px;
     padding: 50px;
     padding-top: 20px;
@@ -153,7 +123,7 @@ a {
     height: 200px;
     width: 400px;
     text-align: center;
-    background-color:  #a1cbddcf;
+    background-color:  #c8deff;
     border-radius: 12px;
     padding: 50px;
     padding-top: 20px;
@@ -195,7 +165,7 @@ a {
     height: 200px;
     width: 400px;
     text-align: center;
-    background-color:  #a1cbddcf;
+    background-color:  #c8deff;
     border-radius: 12px;
     padding: 50px;
     padding-top: 20px;
@@ -210,6 +180,7 @@ footer {
     color: #103060;
     padding: 10px;
     margin-top: 40px;
+    
 }
 
 #section-footer {
@@ -218,21 +189,6 @@ footer {
     padding: 10px 5px;
     align-items: center;
 }
-
 #section-footer h4 {
     margin-bottom: 10px;
-}
-
-.botao:hover {
-    background-color: #4039cb;
-}
-
-.botao {
-    background-color: #103060;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: all 0.3s ease-in-out;
-    text-decoration: none;
 }
