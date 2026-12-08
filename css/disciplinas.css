@@ -173,7 +173,7 @@ span {
 }
 
 a {
-    padding: 5px 99px;
+    padding: 5px 30px;
     border-radius: 4px;
     background-color: #9ee0fc;
     text-decoration: none;
@@ -195,7 +195,6 @@ a:hover {
 
 .link {
     align-items: center;
-    width: 100%;
 }
 
 footer {
