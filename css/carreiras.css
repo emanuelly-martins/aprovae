@@ -73,12 +73,12 @@ header {
     background-color: #c8deff;
     padding: 20px;
     border-radius: 12px;
-    width: 700px;
+    width: 600px;
     border: 2px solid #90b4eb;
 }
 
 .card1 img {
-    width: 600px;
+    width: 500px;
     height: 350px;
     object-fit: cover;
     border-radius: 12px;
